@@ -20,6 +20,7 @@ pip install pyaudio speechrecognition pynput keyboard
 ```
 
 You'll also need **Stereo Mix** enabled as a recording device in your Windows sound settings so the bot can hear your game audio.
+Also you will need to open the whole folder in the IDE you are using, the steps may vary
 
 ---
 
@@ -47,4 +48,5 @@ You'll also need **Stereo Mix** enabled as a recording device in your Windows so
 
 - Make sure the in-game volume is turned up before recording
 - If transcription fails, the audio may have been too quiet or unclear — try again
+
 - The typing speed is randomised slightly to appear more natural
